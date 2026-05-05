@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:de la Torre;Alberto;;;
+FN:Alberto de la Torre
+ORG:Levine, Wenholz, and Smith PLLC
+TITLE:Attorney
+TEL;TYPE=CELL:+15126508334
+TEL;TYPE=WORK:+15129821510
+FAX;TYPE=WORK:+15123675928
+EMAIL:adelatorre@lws.law
+ADR;TYPE=WORK:;;7200 N. Mopac Expy., Ste. 420;Austin;Texas;78731;USA
+URL:https://www.lws.law
+END:VCARD
